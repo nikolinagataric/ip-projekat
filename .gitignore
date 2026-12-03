@@ -1,0 +1,38 @@
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# React
+node_modules/
+dist/
+build/
+.cache/
+student-web/test-artifacts/
+
+# Local configuration and logs
+backend/application-local.properties
+backend/presentation-data/local-manifest*.json
+backend/presentation-data/local-manifest.lock
+backend/student-cv-photos/
+tmp/
+predaja/
+student-cv-photos/
+.env
+.env.*
+!.env.example
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

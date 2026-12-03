@@ -1,0 +1,5 @@
+DB_URL=jdbc:mysql://localhost:3306/studentske_prakse?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true&characterEncoding=utf8
+DB_USERNAME=prakse_app
+DB_PASSWORD=
+app.ai.gemini.api-key=
+app.ai.groq.api-key=

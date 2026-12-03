@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="6.0">
+  <welcome-file-list><welcome-file>home</welcome-file></welcome-file-list>
+  <session-config><tracking-mode>COOKIE</tracking-mode><cookie-config><name>PRAKSE_FACULTY_SESSION</name><path>/faculty-web</path><http-only>true</http-only></cookie-config></session-config>
+  <filter><filter-name>local</filter-name><filter-class>ba.prakse.faculty.web.LocalSecurityFilter</filter-class></filter>
+  <filter-mapping><filter-name>local</filter-name><url-pattern>/*</url-pattern></filter-mapping>
+</web-app>

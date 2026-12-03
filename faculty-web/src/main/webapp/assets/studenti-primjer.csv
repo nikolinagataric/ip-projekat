@@ -1,0 +1,3 @@
+username,password,indexNumber,firstName,lastName,email
+student.primjer1,PrimjerLozinka1,2025/9001,Ana,Primjer,ana.primjer@example.test
+student.primjer2,PrimjerLozinka2,2025/9002,Marko,Primjer,marko.primjer@example.test

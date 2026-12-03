@@ -1,0 +1,21 @@
+<header class="top">
+  <div class="shell portal-header">
+    <div class="portal-identity">
+      <span class="brand">Studentske prakse</span>
+      <span class="role-label">Kompanija</span>
+    </div>
+    <div class="account-menu">
+      <span class="account-name"><c:out value="${sessionScope.user.displayName}"/></span>
+      <form method="post" action="${pageContext.request.contextPath}/logout">
+        <input type="hidden" name="csrf" value="<c:out value='${csrfToken}'/>">
+        <button class="logout-button">Odjava</button>
+      </form>
+    </div>
+    <nav class="portal-nav" aria-label="Navigacija: Kompanija">
+      <a href="${pageContext.request.contextPath}/internships" class="${navSection == 'internships' ? 'nav-current' : 'nav-link'}" ${navSection == 'internships' ? 'aria-current="page"' : ''}>Moji oglasi</a>
+      <a href="${pageContext.request.contextPath}/applications" class="${navSection == 'applications' ? 'nav-current' : 'nav-link'}" ${navSection == 'applications' ? 'aria-current="page"' : ''}>Kandidati</a>
+      <a href="${pageContext.request.contextPath}/placements" class="${navSection == 'placements' ? 'nav-current' : 'nav-link'}" ${navSection == 'placements' ? 'aria-current="page"' : ''}>Dnevnici</a>
+      <a href="${pageContext.request.contextPath}/password" class="${navSection == 'password' ? 'nav-current' : 'nav-link'}" ${navSection == 'password' ? 'aria-current="page"' : ''}>Promjena lozinke</a>
+    </nav>
+  </div>
+</header>

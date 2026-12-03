@@ -1,0 +1,1242 @@
+{
+  "version": 1,
+  "notice": "Svi podaci i pristupni nalozi su fikcionalni i namijenjeni lokalnoj prezentaciji.",
+  "faculty": {
+    "username": "milena.radovic",
+    "password": "Fakultet!2026"
+  },
+  "companyPassword": "Praksa!2026",
+  "studentPassword": "Student!2026",
+  "companies": [
+    {
+      "username": "tokora",
+      "name": "Tokora softver",
+      "active": true
+    },
+    {
+      "username": "svod",
+      "name": "Svod poslovni sistemi",
+      "active": true
+    },
+    {
+      "username": "nitok",
+      "name": "Nitok mreže",
+      "active": true
+    },
+    {
+      "username": "jezgro",
+      "name": "Jezgro podataka",
+      "active": true
+    },
+    {
+      "username": "korak",
+      "name": "Korak digitalni proizvodi",
+      "active": true
+    },
+    {
+      "username": "obris",
+      "name": "Obris studio",
+      "active": false
+    }
+  ],
+  "students": [
+    {
+      "username": "hana.kovacevic",
+      "firstName": "Hana",
+      "lastName": "Kovačević",
+      "email": "hana.kovacevic@example.com",
+      "indexNumber": "RI-2022-041",
+      "address": "Banja Luka",
+      "birthDate": "2002-01-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Računarstvo i informatika",
+          "start": "2022-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: backend servisi. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        },
+        {
+          "type": "TRAINING",
+          "institution": "Centar za otvoreno učenje",
+          "title": "Uvod u timski Git rad",
+          "start": "2025-07-07",
+          "end": "2025-07-25",
+          "description": "Praktične radionice u manjim grupama, sa završnim zadatkom i povratnom informacijom mentora."
+        }
+      ],
+      "experiences": [
+        {
+          "type": "WORK",
+          "organization": "Studentska razvojna sekcija",
+          "position": "Razvoj evidencije knjiga",
+          "start": "2025-07-01",
+          "end": "2025-08-15",
+          "description": "Radila na unosu knjiga i SQL upitima za zaduženja. U paru je provjeravala validaciju i pisala kratke bilješke uz izmjene."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Java",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Spring",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "SQL",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Pregled koda",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Backend servisi",
+        "Obrazovni softver"
+      ]
+    },
+    {
+      "username": "luka.vukovic",
+      "firstName": "Luka",
+      "lastName": "Vuković",
+      "email": "luka.vukovic@example.com",
+      "indexNumber": "RI-2022-042",
+      "address": "Prijedor",
+      "birthDate": "2002-02-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Poslovna informatika",
+          "start": "2022-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: poslovni procesi. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        }
+      ],
+      "experiences": [
+        {
+          "type": "INTERNSHIP",
+          "organization": "Udruženje malih servisa",
+          "position": "Pomoć u sređivanju evidencija",
+          "start": "2025-07-01",
+          "end": "2025-08-15",
+          "description": "Uređivao sintetičku evidenciju servisnih naloga i pripremao pregled nedostajućih podataka za mentorski projekat."
+        }
+      ],
+      "skills": [
+        {
+          "name": "SQL",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Java",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Analiza zahtjeva",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Dokumentovanje",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Poslovni procesi",
+        "Informacioni sistemi"
+      ]
+    },
+    {
+      "username": "ena.babic",
+      "firstName": "Ena",
+      "lastName": "Babić",
+      "email": "ena.babic@example.com",
+      "indexNumber": "RI-2022-043",
+      "address": "Gradiška",
+      "birthDate": "2002-03-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Primijenjena matematika i računarstvo",
+          "start": "2022-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: kvalitet podataka. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        },
+        {
+          "type": "TRAINING",
+          "institution": "Centar za otvoreno učenje",
+          "title": "Pristupačnost web obrazaca",
+          "start": "2025-07-07",
+          "end": "2025-07-25",
+          "description": "Praktične radionice u manjim grupama, sa završnim zadatkom i povratnom informacijom mentora."
+        }
+      ],
+      "experiences": [],
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "SQL",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Deskriptivna statistika",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Vizuelizacija podataka",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Kvalitet podataka",
+        "Podaci o životnoj sredini"
+      ]
+    },
+    {
+      "username": "amar.juric",
+      "firstName": "Amar",
+      "lastName": "Jurić",
+      "email": "amar.juric@example.com",
+      "indexNumber": "RI-2022-044",
+      "address": "Doboj",
+      "birthDate": "2002-04-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Računarske komunikacije",
+          "start": "2022-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: mrežna infrastruktura. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        }
+      ],
+      "experiences": [
+        {
+          "type": "INTERNSHIP",
+          "organization": "Klub tehničke kulture",
+          "position": "Uređivanje laboratorijske mreže",
+          "start": "2025-07-01",
+          "end": "2025-08-15",
+          "description": "Pomagao pri označavanju uređaja i dokumentovanju izolovane mreže za radionice. Automatizovao je provjeru spiska računara."
+        }
+      ],
+      "skills": [
+        {
+          "name": "TCP/IP",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Linux",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Python",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Git",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Mrežna infrastruktura",
+        "Pouzdanost sistema"
+      ]
+    },
+    {
+      "username": "sara.djukic",
+      "firstName": "Sara",
+      "lastName": "Đukić",
+      "email": "sara.djukic@example.com",
+      "indexNumber": "RI-2022-045",
+      "address": "Banja Luka",
+      "birthDate": "2002-05-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Softversko inženjerstvo",
+          "start": "2022-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: digitalni proizvodi. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        },
+        {
+          "type": "TRAINING",
+          "institution": "Centar za otvoreno učenje",
+          "title": "Priprema podataka za analizu",
+          "start": "2025-07-07",
+          "end": "2025-07-25",
+          "description": "Praktične radionice u manjim grupama, sa završnim zadatkom i povratnom informacijom mentora."
+        }
+      ],
+      "experiences": [
+        {
+          "type": "WORK",
+          "organization": "Centar za otvoreno učenje",
+          "position": "Frontend saradnica na studentskom projektu",
+          "start": "2025-07-01",
+          "end": "2025-08-15",
+          "description": "Napravila je pregled rasporeda radionica i provjerila ključne kontrole tastaturom. Dogovarala je prirodne poruke sa organizatorima."
+        }
+      ],
+      "skills": [
+        {
+          "name": "React",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "JavaScript",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "HTML/CSS",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Pristupačnost",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Digitalni proizvodi",
+        "Obrasci i navigacija"
+      ]
+    },
+    {
+      "username": "nikola.pavlovic",
+      "firstName": "Nikola",
+      "lastName": "Pavlović",
+      "email": "nikola.pavlovic@example.com",
+      "indexNumber": "RI-2022-046",
+      "address": "Bijeljina",
+      "birthDate": "2002-06-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Informacioni sistemi",
+          "start": "2022-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: evidencija zaliha. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        }
+      ],
+      "experiences": [],
+      "skills": [
+        {
+          "name": "Java",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "SQL",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Git",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Testiranje upita",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Evidencija zaliha",
+        "Transakcioni sistemi"
+      ]
+    },
+    {
+      "username": "iva.markovic",
+      "firstName": "Iva",
+      "lastName": "Marković",
+      "email": "iva.markovic@example.com",
+      "indexNumber": "RI-2022-047",
+      "address": "Trebinje",
+      "birthDate": "2002-07-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Dizajn digitalnih medija",
+          "start": "2022-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: urednički interfejsi. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        },
+        {
+          "type": "TRAINING",
+          "institution": "Centar za otvoreno učenje",
+          "title": "Uvod u timski Git rad",
+          "start": "2025-07-07",
+          "end": "2025-07-25",
+          "description": "Praktične radionice u manjim grupama, sa završnim zadatkom i povratnom informacijom mentora."
+        }
+      ],
+      "experiences": [
+        {
+          "type": "WORK",
+          "organization": "Atelje za školske publikacije",
+          "position": "Saradnica na digitalnom biltenu",
+          "start": "2025-07-01",
+          "end": "2025-08-15",
+          "description": "Uređivala je raspored tekstova i napravila statičan prototip biltena. Provjeravala je duge naslove i čitljivost na telefonu."
+        }
+      ],
+      "skills": [
+        {
+          "name": "HTML/CSS",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Tipografija",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Prototipovanje",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "JavaScript",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Urednički interfejsi",
+        "Pristupačan dizajn"
+      ]
+    },
+    {
+      "username": "tarik.savic",
+      "firstName": "Tarik",
+      "lastName": "Savić",
+      "email": "tarik.savic@example.com",
+      "indexNumber": "RI-2022-048",
+      "address": "Brčko",
+      "birthDate": "2002-08-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Računarstvo i automatika",
+          "start": "2022-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: automatizacija izvještaja. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        }
+      ],
+      "experiences": [
+        {
+          "type": "INTERNSHIP",
+          "organization": "Studentski laboratorijski klub",
+          "position": "Priprema alata za mjerenja",
+          "start": "2025-07-01",
+          "end": "2025-08-15",
+          "description": "Pisao je skripte za spajanje sintetičkih mjerenja i bilježio porijeklo ulaznih datoteka. Dodao je provjeru neispravnih redova."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "SQL",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Obrada datoteka",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Linux",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Automatizacija izvještaja",
+        "Nadzor servisa"
+      ]
+    },
+    {
+      "username": "mila.petrovic",
+      "firstName": "Mila",
+      "lastName": "Petrović",
+      "email": "mila.petrovic@example.com",
+      "indexNumber": "RI-2023-049",
+      "address": "Banja Luka",
+      "birthDate": "2003-09-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Statistika i poslovna analitika",
+          "start": "2023-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: analitika javnih usluga. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        },
+        {
+          "type": "TRAINING",
+          "institution": "Centar za otvoreno učenje",
+          "title": "Pristupačnost web obrazaca",
+          "start": "2025-07-07",
+          "end": "2025-07-25",
+          "description": "Praktične radionice u manjim grupama, sa završnim zadatkom i povratnom informacijom mentora."
+        }
+      ],
+      "experiences": [],
+      "skills": [
+        {
+          "name": "SQL",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Python",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Provjera kvaliteta",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Prezentovanje rezultata",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Analitika javnih usluga",
+        "Tabelarni podaci"
+      ]
+    },
+    {
+      "username": "david.bozic",
+      "firstName": "David",
+      "lastName": "Božić",
+      "email": "david.bozic@example.com",
+      "indexNumber": "RI-2023-050",
+      "address": "Derventa",
+      "birthDate": "2003-10-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Softversko inženjerstvo",
+          "start": "2023-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: kvalitet softvera. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        }
+      ],
+      "experiences": [
+        {
+          "type": "INTERNSHIP",
+          "organization": "Sekcija za razvoj nastavnih alata",
+          "position": "Provjera web kvizova",
+          "start": "2025-07-01",
+          "end": "2025-08-15",
+          "description": "Pripremao je scenarije za unos pitanja i provjeru rezultata kviza. Greške je opisivao uz korake i očekivano ponašanje."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "JavaScript",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Testni scenariji",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Git",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Kvalitet softvera",
+        "Web aplikacije"
+      ]
+    },
+    {
+      "username": "una.mitrovic",
+      "firstName": "Una",
+      "lastName": "Mitrović",
+      "email": "una.mitrovic@example.com",
+      "indexNumber": "RI-2023-051",
+      "address": "Prnjavor",
+      "birthDate": "2003-11-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Računarske nauke",
+          "start": "2023-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: obrazovne platforme. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        },
+        {
+          "type": "TRAINING",
+          "institution": "Centar za otvoreno učenje",
+          "title": "Priprema podataka za analizu",
+          "start": "2025-07-07",
+          "end": "2025-07-25",
+          "description": "Praktične radionice u manjim grupama, sa završnim zadatkom i povratnom informacijom mentora."
+        }
+      ],
+      "experiences": [
+        {
+          "type": "WORK",
+          "organization": "Omladinska škola programiranja",
+          "position": "Asistentkinja na radionicama",
+          "start": "2025-07-01",
+          "end": "2025-08-15",
+          "description": "Pomagala je polaznicima da podijele zadatak na manje cjeline i pronađu greške u jednostavnim Java programima."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Java",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "HTML/CSS",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "Git",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Timski rad",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Obrazovne platforme",
+        "Razvoj web servisa"
+      ]
+    },
+    {
+      "username": "adnan.maric",
+      "firstName": "Adnan",
+      "lastName": "Marić",
+      "email": "adnan.maric@example.com",
+      "indexNumber": "RI-2023-052",
+      "address": "Tuzla",
+      "birthDate": "2003-12-14",
+      "qualifications": [
+        {
+          "type": "EDUCATION",
+          "institution": "Fakultet primijenjenih nauka Vrbas",
+          "title": "Informacione tehnologije",
+          "start": "2023-10-01",
+          "end": null,
+          "description": "Studijski rad u oblasti: poslovne aplikacije. Samostalni i timski zadaci uz obrazlaganje odabranih rješenja."
+        }
+      ],
+      "experiences": [],
+      "skills": [
+        {
+          "name": "SQL",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "HTML/CSS",
+          "level": "Srednji nivo"
+        },
+        {
+          "name": "JavaScript",
+          "level": "Osnovno praktično iskustvo"
+        },
+        {
+          "name": "Pisanje dokumentacije",
+          "level": "Osnovno praktično iskustvo"
+        }
+      ],
+      "interests": [
+        "Poslovne aplikacije",
+        "Korisnička podrška"
+      ]
+    }
+  ],
+  "internships": [
+    {
+      "company": 0,
+      "title": "Razvoj servisa za raspored laboratorija",
+      "description": "Tim razvija mali sistem za rezervaciju fakultetskih laboratorija. Student uz mentora dodaje provjeru preklapanja termina, piše SQL upite i priprema nekoliko integracionih testova. Prva sedmica služi upoznavanju postojećeg koda i dogovoru o jednom zaokruženom zadatku.",
+      "requirements": "Osnove Jave, relacionih baza i HTTP zahtjeva. Dobrodošlo je iskustvo sa manjim timskim projektom.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Java",
+        "Spring",
+        "SQL",
+        "Git"
+      ],
+      "kind": "future"
+    },
+    {
+      "company": 0,
+      "title": "Provjera kvaliteta portala za kulturne događaje",
+      "description": "Portal objedinjuje programe malih kulturnih ustanova u regiji. Praksa obuhvata pripremu scenarija za unos događaja, automatizaciju nekoliko ponovljivih provjera i jasno opisivanje uočenih grešaka. Student prati kako se prijavljena greška provjerava nakon ispravke.",
+      "requirements": "Pažljiv rad, osnovni Python i razumijevanje HTML obrazaca. Nije potrebno prethodno profesionalno iskustvo.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Python",
+        "HTML/CSS",
+        "Git"
+      ],
+      "kind": "future"
+    },
+    {
+      "company": 0,
+      "title": "Razvoj evidencije pozajmljene laboratorijske opreme",
+      "description": "Student učestvuje u dopuni evidencije uređaja: pregled zaduženja, vraćanje opreme i provjera dozvoljenih izmjena. Rad se dijeli na male zadatke sa pregledom koda, uz posebno objašnjenje transakcija i zaštite podataka.",
+      "requirements": "Java, osnovni SQL i spremnost da se odluke obrazlože kroz kratak pregled koda.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Java",
+        "Spring",
+        "SQL"
+      ],
+      "kind": "ongoing"
+    },
+    {
+      "company": 0,
+      "title": "Unapređenje kataloga nastavnih materijala",
+      "description": "Zadatak je bio urediti katalog materijala za više predmeta: normalizovati oznake, dodati straničenje i provjeriti veze do dokumenata. Student je kroz tri razvojne iteracije povezao backend upite sa jednostavnim web prikazom.",
+      "requirements": "Osnove Jave i JavaScript-a te poznavanje relacionog modela.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Java",
+        "JavaScript",
+        "SQL",
+        "Git"
+      ],
+      "kind": "finished"
+    },
+    {
+      "company": 1,
+      "title": "Evidencija nabavke za malu distributivnu kuću",
+      "description": "Razvija se interni pregled zahtjeva za nabavku, bez računovodstvenih obračuna. Student modeluje stavke zahtjeva, dodaje provjeru količina i priprema izvještaj o otvorenim narudžbama. Mentor pomaže pri razlikovanju poslovnog pravila od ograničenja baze.",
+      "requirements": "Osnovni SQL, Java i interesovanje za poslovne procese. Dovoljno je znanje sa fakultetskih vježbi.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Java",
+        "Spring",
+        "SQL"
+      ],
+      "kind": "future"
+    },
+    {
+      "company": 1,
+      "title": "Obrasci za odobravanje službenih putovanja",
+      "description": "Priprema se pojednostavljen prototip toka od podnošenja zahtjeva do odluke odgovorne osobe. Praksa bi obuhvatila pristupačne obrasce, poruke validacije i prikaz istorije odluka. Obim i konkretni zadaci još se usaglašavaju.",
+      "requirements": "HTML/CSS, osnove React-a i razumijevanje rada sa JSON odgovorima.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "React",
+        "JavaScript",
+        "HTML/CSS"
+      ],
+      "kind": "draft"
+    },
+    {
+      "company": 1,
+      "title": "Pregled zaliha i odstupanja u skladištu",
+      "description": "Student radi na pregledu zaliha male veleprodaje. Upoređuje ulazne evidencije, piše upite za odstupanja i dopunjuje ekran za provjeru pojedinačne stavke. Svaka izmjena se prvo objašnjava na malom kontrolisanom skupu podataka.",
+      "requirements": "SQL spajanja tabela, osnovna Java i pažnja pri radu sa decimalnim vrijednostima.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "SQL",
+        "Java",
+        "Git"
+      ],
+      "kind": "ongoing"
+    },
+    {
+      "company": 1,
+      "title": "Izvještaji o toku servisnih naloga",
+      "description": "Tokom završene prakse pripremljeni su izvještaji o otvorenim i završenim servisnim nalozima. Student je usaglasio značenje statusa sa mentorom, razdvojio upite od prikaza i dokumentovao rubne slučajeve pri promjeni datuma.",
+      "requirements": "SQL grupisanje i osnove web razvoja. Korisno je interesovanje za organizaciju rada servisa.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "SQL",
+        "Java",
+        "HTML/CSS"
+      ],
+      "kind": "finished"
+    },
+    {
+      "company": 2,
+      "title": "Inventar mrežne opreme školskog centra",
+      "description": "Za školski centar priprema se uredan inventar mrežne opreme. Student pomaže pri provjeri zapisa, piše mali Python alat za obradu izvezenih podataka i dokumentuje raspored uređaja. Ne radi se na produkcijskoj mreži bez prisustva mentora.",
+      "requirements": "Osnove TCP/IP-a, pažljivo vođenje evidencije i početno znanje Pythona.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "kind": "future"
+    },
+    {
+      "company": 2,
+      "title": "Analiza dostupnosti internih servisa",
+      "description": "Praksa je predviđena za pregled postojećih zapisa o dostupnosti servisa i izradu dnevnog sažetka. Student bi razlikovao prekid od pogrešnog mjerenja i predložio čitljiv prikaz. Rok za ovu grupu kandidata je istekao.",
+      "requirements": "Python, osnovno razumijevanje HTTP-a i interesovanje za nadzor sistema.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Python",
+        "HTML/CSS"
+      ],
+      "kind": "expired"
+    },
+    {
+      "company": 2,
+      "title": "Dokumentovanje lokalne mreže i rezervnih kopija",
+      "description": "Student uz mentora sređuje dokumentaciju interne mreže i provjerava da su koraci oporavka razumljivi drugom članu tima. Piše skripte za pregled spiska datoteka i bilježi rezultate kontrolisanih proba u izdvojenom okruženju.",
+      "requirements": "Osnove mreža i komandne linije. Važno je uredno dokumentovanje, bez očekivanja administratorskog iskustva.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Python",
+        "Git"
+      ],
+      "kind": "ongoing"
+    },
+    {
+      "company": 2,
+      "title": "Web pregled mrežnih inventara",
+      "description": "Planiran je pregled inventara sa filtriranjem po lokaciji i vrstama uređaja. Student bi dopunio jednostavan interfejs i povezao ga sa postojećim čitalačkim servisom. Nacrt se koristi dok mentor precizira skup početnih zadataka.",
+      "requirements": "JavaScript, HTML/CSS i osnovno poznavanje Git-a.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "JavaScript",
+        "HTML/CSS",
+        "Git"
+      ],
+      "kind": "draft"
+    },
+    {
+      "company": 3,
+      "title": "Analiza korišćenja gradskog biciklističkog sistema",
+      "description": "Na sintetičkim podacima o iznajmljivanju bicikala student istražuje opterećenje stanica po dijelu dana. Priprema čišćenje podataka, SQL agregacije i kratko objašnjenje ograničenja zaključaka. Rezultat je mali reproducibilan izvještaj, bez rada sa ličnim podacima korisnika.",
+      "requirements": "Python, SQL i osnovna deskriptivna statistika. Važno je umjeti objasniti grafikon jednostavnim jezikom.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "kind": "future"
+    },
+    {
+      "company": 3,
+      "title": "Praćenje kvaliteta podataka u bibliotečkom katalogu",
+      "description": "Student pomaže pri pronalaženju dupliranih naslova, nedostajućih kategorija i nedosljednih datuma u sintetičkom katalogu. Definiše nekoliko provjera kvaliteta i priprema pregled za bibliotekara koji provjerava rezultate.",
+      "requirements": "SQL i pažljivo čitanje podataka. Python je koristan, ali se početni koraci rade zajedno s mentorom.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "SQL",
+        "Python"
+      ],
+      "kind": "future"
+    },
+    {
+      "company": 3,
+      "title": "Pregled potrošnje energije javnih objekata",
+      "description": "Priprema se prototip izvještaja o mjesečnim mjerenjima nekoliko zamišljenih javnih objekata. Student bi radio na obradi nedostajućih očitavanja i objašnjenju sezonskih razlika. Konačni obim prakse još nije objavljen.",
+      "requirements": "Osnove statistike, SQL i spremnost da se dokumentuju pretpostavke analize.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Python",
+        "SQL",
+        "HTML/CSS"
+      ],
+      "kind": "draft"
+    },
+    {
+      "company": 3,
+      "title": "Uređivanje skupa podataka o riječnim mjerenjima",
+      "description": "Završena praksa obuhvatila je provjeru mjernih jedinica, označavanje nedostajućih vrijednosti i pripremu izvještaja o sintetičkim riječnim mjerenjima. Student je jasno odvojio opažanja od zaključaka koji nisu podržani podacima.",
+      "requirements": "Python, SQL i osnove rada sa tabelarnim podacima.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "kind": "finished"
+    },
+    {
+      "company": 4,
+      "title": "Interfejs za rezervaciju radionica u centru za mlade",
+      "description": "Mali proizvod omogućava pregled radionica, raspoloživih termina i već poslanog zahtjeva. Student uređuje React komponente, provjerava rad tastaturom i usklađuje poruke kada je grupa popunjena. Mentor vodi sedmični pregled rješenja na telefonu i računaru.",
+      "requirements": "React, JavaScript i osnove pristupačnosti. Dovoljan je jedan samostalno urađen manji interfejs.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "React",
+        "JavaScript",
+        "HTML/CSS",
+        "Git"
+      ],
+      "kind": "future"
+    },
+    {
+      "company": 4,
+      "title": "Uređivanje korisničkog toka za zajedničke vožnje",
+      "description": "Na zatvorenom prototipu za studentske zajedničke vožnje student pojednostavljuje izbor termina i mjesto sastanka. Zadaci su ograničeni na prikaz i validaciju; ne obrađuju se uplate niti stvarne lokacije korisnika.",
+      "requirements": "HTML/CSS i JavaScript, interesovanje za testiranje razumljivosti interfejsa.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "React",
+        "JavaScript",
+        "HTML/CSS"
+      ],
+      "kind": "future"
+    },
+    {
+      "company": 4,
+      "title": "Prototip podsjetnika za kulturne programe",
+      "description": "Tim je tražio pomoć u slaganju malog interfejsa za čuvanje interesovanja i pregled odabranih programa. Fokus je bio na konzistentnim kontrolama, praznim stanjima i jasnim datumima. Rok za prijavljivanje ove grupe je istekao.",
+      "requirements": "Osnove React-a i CSS-a. Nije potrebno poznavanje mobilnih razvojnih okvira.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "React",
+        "HTML/CSS"
+      ],
+      "kind": "expired"
+    },
+    {
+      "company": 4,
+      "title": "Pristupačni obrasci za volonterski centar",
+      "description": "Studentkinja je u završenom ciklusu provjerila prijavne obrasce za volonterske aktivnosti. Preuredila je labele i poruke, obezbijedila vidljiv fokus i provjerila najvažnije tokove bez miša. Završni rezultat prati kratko obrazloženje za organizatore.",
+      "requirements": "HTML/CSS, JavaScript i strpljenje pri provjeri ponašanja obrazaca.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "HTML/CSS",
+        "JavaScript",
+        "Git"
+      ],
+      "kind": "finished"
+    },
+    {
+      "company": 5,
+      "title": "Dizajn pregleda lokalnih zanatskih radionica",
+      "description": "U studiju je pripremljen zadatak za mali katalog zanatskih radionica. Student bi razradio hijerarhiju informacija, napravio pristupačan HTML/CSS prototip i provjerio duge nazive. Nove prijave trenutno nisu dostupne jer nalog kompanije nije aktivan.",
+      "requirements": "Osnove vizuelne hijerarhije i HTML/CSS-a. Portfolio može biti sastavljen od studentskih zadataka.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "HTML/CSS",
+        "JavaScript"
+      ],
+      "kind": "future"
+    },
+    {
+      "company": 5,
+      "title": "Biblioteka obrazaca za prijavu na radionice",
+      "description": "Interni nacrt okuplja najčešća polja i greške u obrascima manjih obrazovnih organizacija. Student bi uredio tipografiju i prototip nekoliko stanja, uz provjeru tastature i uskih ekrana.",
+      "requirements": "HTML/CSS i interesovanje za razumljive obrasce i prirodne poruke.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "HTML/CSS",
+        "Git"
+      ],
+      "kind": "draft"
+    },
+    {
+      "company": 5,
+      "title": "Pregled tipografije digitalnog časopisa",
+      "description": "Zatvoreni ciklus bavio se dužinom reda, hijerarhijom podnaslova i prikazom citata u zamišljenom digitalnom časopisu. Zadaci su bili ograničeni na prototip i dokumentovanje odluka, bez nove platforme za objavljivanje.",
+      "requirements": "Osnove CSS-a i pažnja pri radu sa tekstom na različitim ekranima.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "HTML/CSS",
+        "JavaScript"
+      ],
+      "kind": "finished"
+    },
+    {
+      "company": 5,
+      "title": "Prototip rasporeda za mali izložbeni prostor",
+      "description": "Pripremljen je zadatak za pregled izložbi i termina stručnog vođenja. Student bi radio na jasnim datumima, kontrastu i rasporedu dužih naslova. Kompanijski nalog trenutno nije aktivan i oglas se ne prikazuje među dostupnim praksama.",
+      "requirements": "HTML/CSS i osnovno razumijevanje interaktivnih kontrola.",
+      "restrictions": "Rad uz mentora, u dogovorenim terminima usklađenim sa nastavom. Praksa ne uključuje samostalne izmjene produkcijskih sistema.",
+      "technologies": [
+        "HTML/CSS",
+        "React"
+      ],
+      "kind": "future"
+    }
+  ],
+  "applications": [
+    {
+      "student": 0,
+      "internship": 3,
+      "status": "ACCEPTED"
+    },
+    {
+      "student": 0,
+      "internship": 2,
+      "status": "ACCEPTED"
+    },
+    {
+      "student": 0,
+      "internship": 0,
+      "status": "PENDING"
+    },
+    {
+      "student": 0,
+      "internship": 4,
+      "status": "REJECTED"
+    },
+    {
+      "student": 1,
+      "internship": 7,
+      "status": "ACCEPTED"
+    },
+    {
+      "student": 1,
+      "internship": 4,
+      "status": "PENDING"
+    },
+    {
+      "student": 2,
+      "internship": 15,
+      "status": "ACCEPTED"
+    },
+    {
+      "student": 2,
+      "internship": 12,
+      "status": "PENDING"
+    },
+    {
+      "student": 3,
+      "internship": 10,
+      "status": "ACCEPTED"
+    },
+    {
+      "student": 3,
+      "internship": 1,
+      "status": "REJECTED"
+    },
+    {
+      "student": 4,
+      "internship": 19,
+      "status": "ACCEPTED"
+    },
+    {
+      "student": 4,
+      "internship": 16,
+      "status": "PENDING"
+    },
+    {
+      "student": 5,
+      "internship": 6,
+      "status": "ACCEPTED"
+    },
+    {
+      "student": 6,
+      "internship": 20,
+      "status": "PENDING"
+    },
+    {
+      "student": 6,
+      "internship": 17,
+      "status": "REJECTED"
+    },
+    {
+      "student": 7,
+      "internship": 8,
+      "status": "PENDING"
+    },
+    {
+      "student": 7,
+      "internship": 13,
+      "status": "PENDING"
+    },
+    {
+      "student": 8,
+      "internship": 12,
+      "status": "REJECTED"
+    },
+    {
+      "student": 9,
+      "internship": 1,
+      "status": "PENDING"
+    }
+  ],
+  "logs": [
+    {
+      "internship": 3,
+      "entries": [
+        {
+          "activities": "Pregledala sam strukturu kataloga i nacrtala veze između predmeta, oznaka i materijala. Sa mentorom sam izdvojila tri česta upita i napravila mali skup podataka za provjeru.",
+          "learnings": "Jasnije razlikujem oznaku materijala od kategorije predmeta i razumijem zašto je veza više-prema-više potrebna.",
+          "obstacles": "Dio starih oznaka imao je isto značenje pod različitim nazivima; pripremila sam prijedlog objedinjavanja."
+        },
+        {
+          "activities": "Dodala sam straničenje liste i provjerila prelazak između stranica kada više materijala ima isti datum. Napisala sam bilješke uz upite i prošla pregled koda.",
+          "learnings": "Stabilan dodatni kriterijum sortiranja je važan čak i na maloj listi.",
+          "obstacles": "Prva verzija brojanja duplirala je materijale sa više oznaka; izdvojila sam brojanje osnovnih zapisa."
+        },
+        {
+          "activities": "Povezala sam pregled sa web prikazom i provjerila dugačke naslove i prazne rezultate. Doradila sam poruke i pripremila kratak vodič za narednog studenta.",
+          "learnings": "Provjera praznih stanja pomaže da interfejs objasni rezultat umjesto da djeluje kao greška.",
+          "obstacles": "Nekoliko starih veza više nije bilo dostupno; označila sam ih za ručnu provjeru bez automatskog brisanja."
+        }
+      ]
+    },
+    {
+      "internship": 2,
+      "entries": [
+        {
+          "activities": "Upoznala sam model opreme i provjerila tok zaduživanja na kontrolisanom skupu uređaja. Zapisala sam pitanja o vraćanju djelimično preuzetog kompleta.",
+          "learnings": "Transakcija treba da obuhvati sve stavke jednog zaduženja.",
+          "obstacles": "Dogovoreno je dodatno pojašnjenje pravila za komplete."
+        },
+        {
+          "activities": "Dodala sam provjeru dozvoljene promjene statusa i SQL upit za pregled aktivnih zaduženja. Mentor je pregledao moje imenovanje i obradu grešaka.",
+          "learnings": "Provjera vlasništva mora biti u servisu, nezavisno od prikazanih dugmadi.",
+          "obstacles": "Jedan upit nije obuhvatio opremu bez ranijih zaduženja; ispravila sam vrstu spajanja."
+        },
+        {
+          "activities": "Provjerila sam vraćanje opreme i dopunila opis očekivanih poruka. Uporedila sam sačuvano stanje poslije odbijenog i uspješnog zahtjeva.",
+          "learnings": "Koristan test provjerava i da podaci nisu djelimično izmijenjeni.",
+          "obstacles": "Preostalo je usaglašavanje teksta potvrde sa osobom koja vodi laboratoriju."
+        }
+      ]
+    },
+    {
+      "internship": 7,
+      "entries": [
+        {
+          "activities": "Mapirao sam statuse servisnih naloga i sastavio osnovne SQL agregacije. Sa mentorom sam provjerio da li izvještaj broji nalog ili pojedinačnu intervenciju.",
+          "learnings": "Definicija mjere mora biti dogovorena prije pisanja izvještaja.",
+          "obstacles": "Dva odjeljenja koristila su različit naziv za isto stanje."
+        },
+        {
+          "activities": "Dodao sam prikaz otvorenih naloga po sedmici i provjerio slučajeve sa praznim datumom završetka. Uporedio sam rezultat sa ručno prebrojanim skupom.",
+          "learnings": "NULL datum nije isto što i datum koji još nije nastupio.",
+          "obstacles": "Ispravio sam uslov koji je izostavljao naloge bez završetka."
+        },
+        {
+          "activities": "Dokumentovao sam značenje kolona i pripremio primjer čitanja izvještaja za servisera. Doradio sam prikaz na malom ekranu.",
+          "learnings": "Dobra tabela daje dovoljno konteksta bez ponavljanja cijelog zapisa.",
+          "obstacles": "Dugi nazivi su tražili širu kolonu i vodoravno pomjeranje unutar tabele."
+        }
+      ]
+    },
+    {
+      "internship": 15,
+      "entries": [
+        {
+          "activities": "Popisala sam jedinice mjerenja i pripremila provjere nedostajućih vrijednosti. Pratila sam porijeklo svake sintetičke ulazne datoteke.",
+          "learnings": "Nedostajuće očitavanje ne treba zamijeniti nulom bez obrazloženja.",
+          "obstacles": "Jedna datoteka je koristila drugačiji decimalni separator."
+        },
+        {
+          "activities": "Ujednačila sam nazive kolona i dodala izvještaj o odbačenim redovima. Provjerila sam dnevne agregacije na malom ručno izračunatom skupu.",
+          "learnings": "Provjera kvaliteta treba da bude odvojena od završne analize.",
+          "obstacles": "Otkrila sam dva ponovljena vremena očitavanja i dogovorila način označavanja."
+        },
+        {
+          "activities": "Pripremila sam završni pregled i objasnila uticaj praznina u mjerenju. Mentor je provjerio zaključke i reproducibilnost koraka.",
+          "learnings": "Grafikon je koristan tek kada su mu objašnjeni jedinice, obuhvat i ograničenja.",
+          "obstacles": "Za kraći prekid nije bilo dovoljno podataka za pouzdano poređenje; taj dio nisam tumačila."
+        }
+      ]
+    },
+    {
+      "internship": 10,
+      "entries": [
+        {
+          "activities": "Pregledao sam postojeći inventar i uskladio oznake uređaja sa šemom izolovane mreže. Napravio sam spisak dijelova dokumentacije koje treba dopuniti.",
+          "learnings": "Dokumentacija treba da omogući drugoj osobi da ponovi postupak.",
+          "obstacles": "Dvije oznake su bile zamijenjene u starom crtežu."
+        },
+        {
+          "activities": "Napisao sam skriptu za pregled spiska rezervnih kopija i provjerio je na izdvojenom direktoriju. Rezultat sam sažeo bez osjetljivih putanja.",
+          "learnings": "Uspješan završetak skripte nije dovoljan dokaz da je sadržaj upotrebljiv.",
+          "obstacles": "Jedna prazna datoteka se ranije vodila kao uspješna kopija."
+        },
+        {
+          "activities": "Uz mentora sam prošao kontrolisanu probu oporavka i doradio redoslijed koraka. Zabilježio sam očekivano trajanje i provjere nakon postupka.",
+          "learnings": "Provjera oporavka je jednako važna kao samo pravljenje kopije.",
+          "obstacles": "Jedan korak je zavisio od ranijeg podešavanja; sada je izričito naveden."
+        }
+      ]
+    },
+    {
+      "internship": 19,
+      "entries": [
+        {
+          "activities": "Pregledala sam obrasce za prijavu volontera i zabilježila redoslijed fokusa. Razdvojila sam obavezna polja od korisnih, ali opcionih podataka.",
+          "learnings": "Jasna labela smanjuje potrebu za dodatnim objašnjenjem.",
+          "obstacles": "Placeholder je na dva mjesta bio jedini opis polja."
+        },
+        {
+          "activities": "Uskladila sam poruke validacije i dodala vidljiv fokus. Provjerila sam duže poruke na telefonu i unos samo tastaturom.",
+          "learnings": "Greška treba da kaže koje polje treba ispraviti i da sačuva prethodni unos.",
+          "obstacles": "Jedna poruka je širila cijelu stranicu; riješila sam prelamanje teksta."
+        },
+        {
+          "activities": "Pripremila sam završni pregled obrazaca i kratke bilješke za organizatore. Provjerila sam prazna stanja i ponovno otvaranje sačuvanog unosa.",
+          "learnings": "Dosljednost kontrola je važnija od dodatnih ukrasa.",
+          "obstacles": "Ostalo je da organizatori izaberu kraći naziv jedne aktivnosti."
+        }
+      ]
+    },
+    {
+      "internship": 6,
+      "entries": [
+        {
+          "activities": "Uporedio sam ulazne evidencije i nacrtao veze artikla, skladišta i kretanja robe. Pripremio sam mali skup za provjeru količina.",
+          "learnings": "Ista šifra artikla ne znači isto stanje u svakom skladištu.",
+          "obstacles": "Stara tabela je miješala naziv skladišta i njegovu oznaku."
+        },
+        {
+          "activities": "Napisao sam upite za odstupanja i provjerio artikle bez prometa. Sa mentorom sam pregledao granice transakcije pri unosu korekcije.",
+          "learnings": "Grupisanje mora da prati poslovni ključ, ne samo naziv artikla.",
+          "obstacles": "Ispravio sam dupliranje kada postoji više ulaznih dokumenata."
+        },
+        {
+          "activities": "Povezao sam pregled sa detaljem stavke i provjerio poruke za prazne rezultate. Dokumentovao sam način ručne kontrole prije potvrde korekcije.",
+          "learnings": "Korisnik treba da vidi porijeklo razlike prije nego što je izmijeni.",
+          "obstacles": "Preostala je provjera kako se prikazuje korekcija bez komentara."
+        }
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "internship": 3,
+      "companyGrade": 4,
+      "companyComment": "Hana je samostalno pripremila upite i pažljivo primijenila povratne informacije iz pregleda koda. Posebno je dobro dokumentovala problem dupliranih rezultata. Naredni korak je sigurnije planiranje vremena za završne provjere.",
+      "facultyGrade": 9,
+      "facultyComment": "Dnevnik povezuje konkretne zadatke sa stečenim znanjem. Završni prikaz i objašnjenje stabilnog straničenja su jasni i provjerljivi."
+    },
+    {
+      "internship": 7,
+      "companyGrade": 4,
+      "companyComment": "Luka je dosljedno provjeravao značenje podataka prije izrade izvještaja. Dobro je komunicirao otvorena pitanja i uredno dokumentovao rubne slučajeve. Preporučuje se više vježbe u procjeni troška složenijih upita."
+    },
+    {
+      "internship": 15,
+      "companyGrade": 5,
+      "companyComment": "Ena je pažljivo vodila porijeklo podataka i odvojila provjeru kvaliteta od tumačenja rezultata. Samostalno je prepoznala ograničenja zaključaka i pripremila reproducibilan postupak.",
+      "facultyGrade": 10,
+      "facultyComment": "Rad pokazuje vrlo dobro povezivanje statistike, SQL-a i programiranja. Ograničenja analize su jasno obrazložena, a sedmični zapisi prate razvoj rješenja."
+    },
+    {
+      "internship": 19,
+      "facultyGrade": 9,
+      "facultyComment": "Sara je argumentovala odluke o labelama, fokusu i porukama validacije. Dnevnik prikazuje konkretne provjere i razumijevanje pristupačnosti. Procjena kompanije još nije unesena."
+    }
+  ]
+}
